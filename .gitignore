@@ -1,0 +1,16 @@
+node_modules/
+.next/
+dist/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
+.DS_Store
+._*
